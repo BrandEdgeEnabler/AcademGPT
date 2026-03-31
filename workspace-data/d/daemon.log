@@ -26197,3 +26197,20 @@ Time taken for 'nx/js/dependencies-and-lockfile:createNodes' 0.4959999999999809m
 [NX v22.6.3 Daemon Client] - 2026-03-31T14:29:41.734Z - [Messenger] Message sent
 [NX v22.6.3 Daemon Server] - 2026-03-31T14:29:41.749Z - Received raw message of length 42
 [NX v22.6.3 Daemon Server] - 2026-03-31T14:29:41.749Z - Received json message of type REGISTER_PROJECT_GRAPH_LISTENER
+[NX v22.6.3 Daemon Server] - 2026-03-31T14:53:42.612Z - Closed a connection. Number of open connections: 3
+[NX v22.6.3 Daemon Client] - 2026-03-31T14:53:42.612Z - [ProjectGraphListener] Socket closed, triggering reconnection
+[NX v22.6.3 Daemon Server] - 2026-03-31T14:53:44.666Z - Closed a connection. Number of open connections: 2
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.165Z - [WATCHER]: .gitignore was deleted
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.165Z - [SYNC]: clearing sync generators cache due to file changes
+[NX v22.6.3 Daemon Client] - 2026-03-31T15:24:27.174Z - [ProjectGraphListener] Socket closed, triggering reconnection
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.173Z - [WATCHER]: Processing file changes in outputs
+[NX v22.6.3 Daemon Client] - 2026-03-31T15:24:27.176Z - [ProjectGraphListener] Starting reconnection for 1 callbacks
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.175Z - [WATCHER]: Stopping the watcher for c:\projects\academgpt (sources)
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.179Z - Closed a connection. Number of open connections: 1
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.179Z - Closed a connection. Number of open connections: 0
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.179Z - [WATCHER]: Stopping the watcher for c:\projects\academgpt (outputs)
+[NX v22.6.3 Daemon Client] - 2026-03-31T15:24:27.182Z - [Client] Waiting for server (max: 6000 attempts, 10ms interval)
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.188Z - [LATEST-NX]: Cleaning up latest Nx installation from C:\Users\tanif\AppData\Local\Temp\tmp-17156-nXcmfDBIiz8n
+[NX v22.6.3 Daemon Server] - 2026-03-31T15:24:27.200Z - Server stopped because: "Stopping the daemon the set of ignored files changed (native)"
+[NX v22.6.3 Daemon Client] - 2026-03-31T15:27:53.525Z - [Client] Server not available after 6000 attempts
+[NX v22.6.3 Daemon Client] - 2026-03-31T15:27:53.527Z - [ProjectGraphListener] Failed to reconnect - server unavailable

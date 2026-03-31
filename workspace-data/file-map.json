@@ -1,0 +1,324 @@
+{
+  "version": "6.0",
+  "nxVersion": "22.6.3",
+  "pathMappings": {},
+  "nxJsonPlugins": [],
+  "fileMap": {
+    "nonProjectFiles": [
+      {
+        "file": ".gitignore",
+        "hash": "12990309872111536764"
+      },
+      {
+        "file": ".nx/nxw.js",
+        "hash": "8404559083443998873"
+      },
+      {
+        "file": "nx",
+        "hash": "8108031838021157773"
+      },
+      {
+        "file": "nx.bat",
+        "hash": "16119536321561623970"
+      },
+      {
+        "file": "nx.json",
+        "hash": "3361582596625257163"
+      },
+      {
+        "file": "package-lock.json",
+        "hash": "10062919033432574674"
+      },
+      {
+        "file": "web/.gitignore",
+        "hash": "7659802768140328695"
+      },
+      {
+        "file": "web/README.md",
+        "hash": "3643427692363112512"
+      },
+      {
+        "file": "web/app.vue",
+        "hash": "10576739408876203374"
+      },
+      {
+        "file": "web/assets/css/main.css",
+        "hash": "3391553823493686170"
+      },
+      {
+        "file": "web/components/layout/AppHeader.vue",
+        "hash": "14415659521536622684"
+      },
+      {
+        "file": "web/components/layout/AppSidebar.vue",
+        "hash": "2012970876657184261"
+      },
+      {
+        "file": "web/components/layout/AppTopbar.vue",
+        "hash": "2425813357046162339"
+      },
+      {
+        "file": "web/components/layout/SidebarLink.vue",
+        "hash": "14289443633782013569"
+      },
+      {
+        "file": "web/components/layout/UserDropdown.vue",
+        "hash": "12807021391648274982"
+      },
+      {
+        "file": "web/components/ui/BaseBadge.vue",
+        "hash": "5258381898176478499"
+      },
+      {
+        "file": "web/components/ui/BaseButton.vue",
+        "hash": "14855185753838358862"
+      },
+      {
+        "file": "web/components/ui/BaseCard.vue",
+        "hash": "4255744571820286796"
+      },
+      {
+        "file": "web/components/ui/BaseContainer.vue",
+        "hash": "5335670897922495967"
+      },
+      {
+        "file": "web/components/ui/BaseInput.vue",
+        "hash": "206991876941112572"
+      },
+      {
+        "file": "web/features/advisors/components/AdvisorChat.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/advisors/components/MessageInput.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/advisors/components/MessageList.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/calendar/components/CalendarDay.vue",
+        "hash": "16278837843561266437"
+      },
+      {
+        "file": "web/features/calendar/components/CalendarGrid.vue",
+        "hash": "4763230589381952395"
+      },
+      {
+        "file": "web/features/calendar/components/CalendarHeader.vue",
+        "hash": "17015735483996104999"
+      },
+      {
+        "file": "web/features/calendar/composables/useCalendar.ts",
+        "hash": "10994328930062637742"
+      },
+      {
+        "file": "web/features/calendar/stores/calendar.store.ts",
+        "hash": "8294430843443576891"
+      },
+      {
+        "file": "web/features/chat/components/ChatWindow.vue",
+        "hash": "4390988767499090844"
+      },
+      {
+        "file": "web/features/chat/components/MessageBubble.vue",
+        "hash": "14891659869495980358"
+      },
+      {
+        "file": "web/features/chat/composables/useChat.ts",
+        "hash": "17334534124491555637"
+      },
+      {
+        "file": "web/features/chat/stores/chat.store.ts",
+        "hash": "12505498819750296524"
+      },
+      {
+        "file": "web/features/dashboard/components/StatCard.vue",
+        "hash": "4169214032989980211"
+      },
+      {
+        "file": "web/features/dashboard/components/StatsGrid.vue",
+        "hash": "14042254502994948297"
+      },
+      {
+        "file": "web/features/dashboard/components/WelcomeBanner.vue",
+        "hash": "16313391186607032322"
+      },
+      {
+        "file": "web/features/dashboard/composables/useDashboard.ts",
+        "hash": "16181487786495095063"
+      },
+      {
+        "file": "web/features/goals/components/GoalInput.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/goals/components/GoalItem.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/goals/components/GoalList.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/planner/components/TaskInput.vue",
+        "hash": "11784622026413283748"
+      },
+      {
+        "file": "web/features/planner/components/TaskItem.vue",
+        "hash": "12357867695274177580"
+      },
+      {
+        "file": "web/features/planner/components/TaskList.vue",
+        "hash": "4292578498611464320"
+      },
+      {
+        "file": "web/features/planner/composables/usePlanner.ts",
+        "hash": "8013247315097312530"
+      },
+      {
+        "file": "web/features/planner/stores/planner.store.ts",
+        "hash": "9832148450967464750"
+      },
+      {
+        "file": "web/features/progress/components/ProgressChart.vue",
+        "hash": "11212495418541274259"
+      },
+      {
+        "file": "web/features/progress/components/ProgressStats.vue",
+        "hash": "8629600308321809247"
+      },
+      {
+        "file": "web/features/progress/components/ProgressSummary.vue",
+        "hash": "13225002909640199587"
+      },
+      {
+        "file": "web/features/progress/composables/useProgress.ts",
+        "hash": "13466243116228887560"
+      },
+      {
+        "file": "web/features/progress/stores/calendar.store.ts",
+        "hash": "8294430843443576891"
+      },
+      {
+        "file": "web/features/resources/components/ResourceCard.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/resources/components/ResourceList.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/settings/components/SettingsModal.vue",
+        "hash": "7396907664585836352"
+      },
+      {
+        "file": "web/features/settings/stores/settings.store.ts",
+        "hash": "4095494473764870431"
+      },
+      {
+        "file": "web/features/timetable/components/TimetableGrid.vue",
+        "hash": "16330132607598754047"
+      },
+      {
+        "file": "web/layouts/auth.vue",
+        "hash": "14457421845352022447"
+      },
+      {
+        "file": "web/layouts/default.vue",
+        "hash": "18330388755631864737"
+      },
+      {
+        "file": "web/nuxt.config.ts",
+        "hash": "4027586901120269055"
+      },
+      {
+        "file": "web/package-lock.json",
+        "hash": "2411831707361119170"
+      },
+      {
+        "file": "web/package.json",
+        "hash": "4193303133775609650"
+      },
+      {
+        "file": "web/pages/calendar.vue",
+        "hash": "4623595714017472577"
+      },
+      {
+        "file": "web/pages/chat.vue",
+        "hash": "7647247468913231927"
+      },
+      {
+        "file": "web/pages/index.vue",
+        "hash": "10045492923370147745"
+      },
+      {
+        "file": "web/pages/login.vue",
+        "hash": "12421690785415393964"
+      },
+      {
+        "file": "web/pages/planner.vue",
+        "hash": "5429002600021232674"
+      },
+      {
+        "file": "web/pages/progress.vue",
+        "hash": "2381403812780982307"
+      },
+      {
+        "file": "web/pages/student/dashboard.vue",
+        "hash": "6394504176881671356"
+      },
+      {
+        "file": "web/pages/test.vue",
+        "hash": "15435259867482543214"
+      },
+      {
+        "file": "web/pnpm-lock.yaml",
+        "hash": "17046148744327168333"
+      },
+      {
+        "file": "web/public/favicon.ico",
+        "hash": "11254174431594941832"
+      },
+      {
+        "file": "web/public/robots.txt",
+        "hash": "7234113259409800413"
+      },
+      {
+        "file": "web/stores/test.ts",
+        "hash": "16270536257183973888"
+      },
+      {
+        "file": "web/stores/user.ts",
+        "hash": "10759154714850036915"
+      },
+      {
+        "file": "web/tailwind.config.js",
+        "hash": "6439452088505827264"
+      },
+      {
+        "file": "web/tsconfig.json",
+        "hash": "14620515028376094423"
+      },
+      {
+        "file": "web/types/calendar.ts",
+        "hash": "13502831027532379410"
+      },
+      {
+        "file": "web/types/chat.ts",
+        "hash": "17343914648255086544"
+      },
+      {
+        "file": "web/types/planner.ts",
+        "hash": "7143824412125797936"
+      },
+      {
+        "file": "web/types/user.ts",
+        "hash": "2693225863124968711"
+      }
+    ],
+    "projectFileMap": {}
+  },
+  "externalNodesHash": "3244421341483603138"
+}

@@ -6,12 +6,320 @@
   "fileMap": {
     "nonProjectFiles": [
       {
-        "file": ".gitignore",
-        "hash": "12990309872111536764"
+        "file": ".env",
+        "hash": "680550639606355155"
+      },
+      {
+        "file": ".nx/.gitattributes",
+        "hash": "13194702717607086212"
+      },
+      {
+        "file": ".nx/installation/package-lock.json",
+        "hash": "11532592474978661291"
+      },
+      {
+        "file": ".nx/installation/package.json",
+        "hash": "5862282756974136979"
       },
       {
         "file": ".nx/nxw.js",
         "hash": "8404559083443998873"
+      },
+      {
+        "file": "academgpt",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "ai-service/Dockerfile",
+        "hash": "14156050287807017115"
+      },
+      {
+        "file": "ai-service/app/main.py",
+        "hash": "7109538021842292957"
+      },
+      {
+        "file": "ai-service/requirements.txt",
+        "hash": "8638953516678940008"
+      },
+      {
+        "file": "api/.env",
+        "hash": "680550639606355155"
+      },
+      {
+        "file": "api/Dockerfile",
+        "hash": "16235702039364774619"
+      },
+      {
+        "file": "api/dist/ai/ai.controller.js",
+        "hash": "17142079499484462413"
+      },
+      {
+        "file": "api/dist/app.controller.js",
+        "hash": "4876815422621744543"
+      },
+      {
+        "file": "api/dist/app.module.js",
+        "hash": "8527194805209881222"
+      },
+      {
+        "file": "api/dist/auth/auth.controller.js",
+        "hash": "16551434347082112217"
+      },
+      {
+        "file": "api/dist/auth/auth.module.js",
+        "hash": "13164633293357872010"
+      },
+      {
+        "file": "api/dist/auth/auth.service.js",
+        "hash": "1746701707883181209"
+      },
+      {
+        "file": "api/dist/auth/dto/login.dto.js",
+        "hash": "15018617753651127935"
+      },
+      {
+        "file": "api/dist/auth/jwt.strategy.js",
+        "hash": "10781151356908409585"
+      },
+      {
+        "file": "api/dist/auth/ws-jwt.guard.js",
+        "hash": "7680972355052120567"
+      },
+      {
+        "file": "api/dist/chat/chat.gateway.js",
+        "hash": "17655692147000681833"
+      },
+      {
+        "file": "api/dist/chat/chat.module.js",
+        "hash": "4108207892931747533"
+      },
+      {
+        "file": "api/dist/common/guards/decorators/roles.decorator.js",
+        "hash": "4469764048262876761"
+      },
+      {
+        "file": "api/dist/common/guards/jwt-auth.guard.js",
+        "hash": "9604819632149049495"
+      },
+      {
+        "file": "api/dist/common/interceptors/audit.interceptor.js",
+        "hash": "3452514860112392069"
+      },
+      {
+        "file": "api/dist/escalations/dto/create-escalation.dto.js",
+        "hash": "16006573997263147386"
+      },
+      {
+        "file": "api/dist/escalations/dto/escalations.service.js",
+        "hash": "2444469411763651525"
+      },
+      {
+        "file": "api/dist/escalations/dto/send-message.dto.js",
+        "hash": "1727135291016875685"
+      },
+      {
+        "file": "api/dist/escalations/dto/update-status.dto.js",
+        "hash": "510675562323243777"
+      },
+      {
+        "file": "api/dist/escalations/escalations.controller.js",
+        "hash": "6612925382566518349"
+      },
+      {
+        "file": "api/dist/escalations/escalations.gateway.js",
+        "hash": "8493976942862212913"
+      },
+      {
+        "file": "api/dist/escalations/escalations.module.js",
+        "hash": "3618969952071697765"
+      },
+      {
+        "file": "api/dist/escalations/escalations.service.js",
+        "hash": "14406681521742432376"
+      },
+      {
+        "file": "api/dist/main.js",
+        "hash": "2042242646018183951"
+      },
+      {
+        "file": "api/dist/prisma/prisma.service.js",
+        "hash": "10991329908973966954"
+      },
+      {
+        "file": "api/dist/prisma/seed.js",
+        "hash": "573721023869398186"
+      },
+      {
+        "file": "api/dist/users/dto/create-user.dto.js",
+        "hash": "4469764048262876761"
+      },
+      {
+        "file": "api/dist/users/users.controller.js",
+        "hash": "4469764048262876761"
+      },
+      {
+        "file": "api/dist/users/users.module.js",
+        "hash": "4975324574682583467"
+      },
+      {
+        "file": "api/dist/users/users.service.js",
+        "hash": "16398187769327167955"
+      },
+      {
+        "file": "api/nest-cli.json",
+        "hash": "1538582124660558323"
+      },
+      {
+        "file": "api/package-lock.json",
+        "hash": "1303561817876552593"
+      },
+      {
+        "file": "api/package.json",
+        "hash": "16497949217423253776"
+      },
+      {
+        "file": "api/prisma/schema.prisma",
+        "hash": "7570040052902483316"
+      },
+      {
+        "file": "api/prisma/seed.ts",
+        "hash": "18119100696684931777"
+      },
+      {
+        "file": "api/response.py",
+        "hash": "10428999341812821068"
+      },
+      {
+        "file": "api/response_v1.1",
+        "hash": "14970268664138617400"
+      },
+      {
+        "file": "api/src/ai/ai.controller.ts",
+        "hash": "17796349151760684362"
+      },
+      {
+        "file": "api/src/app.controller.ts",
+        "hash": "10057325002805206027"
+      },
+      {
+        "file": "api/src/app.module.ts",
+        "hash": "10372628167667155978"
+      },
+      {
+        "file": "api/src/auth/auth.controller.ts",
+        "hash": "5434632444072630355"
+      },
+      {
+        "file": "api/src/auth/auth.module.ts",
+        "hash": "4733475692372437239"
+      },
+      {
+        "file": "api/src/auth/auth.service.ts",
+        "hash": "9880821121454525078"
+      },
+      {
+        "file": "api/src/auth/dto/login.dto.ts",
+        "hash": "17248174299647354862"
+      },
+      {
+        "file": "api/src/auth/jwt.strategy.ts",
+        "hash": "3994302693855366724"
+      },
+      {
+        "file": "api/src/auth/ws-jwt.guard.ts",
+        "hash": "1337487788938016996"
+      },
+      {
+        "file": "api/src/chat/chat.gateway.ts",
+        "hash": "3597474738647259935"
+      },
+      {
+        "file": "api/src/chat/chat.module.ts",
+        "hash": "5987588425375310654"
+      },
+      {
+        "file": "api/src/common/guards/decorators/roles.decorator.ts",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "api/src/common/guards/jwt-auth.guard.ts",
+        "hash": "14690814907764010817"
+      },
+      {
+        "file": "api/src/common/interceptors/audit.interceptor.ts",
+        "hash": "9114895062417551542"
+      },
+      {
+        "file": "api/src/escalations/dto/create-escalation.dto.ts",
+        "hash": "3547320373447513352"
+      },
+      {
+        "file": "api/src/escalations/dto/send-message.dto.ts",
+        "hash": "9657663943872539169"
+      },
+      {
+        "file": "api/src/escalations/dto/update-status.dto.ts",
+        "hash": "16926969280709982776"
+      },
+      {
+        "file": "api/src/escalations/escalations.controller.ts",
+        "hash": "127472829136116630"
+      },
+      {
+        "file": "api/src/escalations/escalations.gateway.ts",
+        "hash": "8650723290134014431"
+      },
+      {
+        "file": "api/src/escalations/escalations.module.ts",
+        "hash": "449648032799261291"
+      },
+      {
+        "file": "api/src/escalations/escalations.service.ts",
+        "hash": "18342896971088800362"
+      },
+      {
+        "file": "api/src/main.ts",
+        "hash": "298443563220768810"
+      },
+      {
+        "file": "api/src/prisma/prisma.service.ts",
+        "hash": "201466026772068703"
+      },
+      {
+        "file": "api/src/prisma/seed.ts",
+        "hash": "6780265058258911685"
+      },
+      {
+        "file": "api/src/users/dto/create-user.dto.ts",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "api/src/users/users.controller.ts",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "api/src/users/users.module.ts",
+        "hash": "4131249156798758024"
+      },
+      {
+        "file": "api/src/users/users.service.ts",
+        "hash": "15542828357989720188"
+      },
+      {
+        "file": "api/tsconfig.json",
+        "hash": "16997430476521408539"
+      },
+      {
+        "file": "docker-compose.db.yml",
+        "hash": "12997922527690628709"
+      },
+      {
+        "file": "docker-compose.yml",
+        "hash": "4843111258051684225"
+      },
+      {
+        "file": "init-db/01-init.sql",
+        "hash": "13079587970128930989"
       },
       {
         "file": "nx",
@@ -27,7 +335,159 @@
       },
       {
         "file": "package-lock.json",
-        "hash": "10062919033432574674"
+        "hash": "8013807024316154409"
+      },
+      {
+        "file": "package.json",
+        "hash": "2927928990061434534"
+      },
+      {
+        "file": "pnpm-lock.yaml",
+        "hash": "2751268838552595702"
+      },
+      {
+        "file": "prisma.config.ts",
+        "hash": "10821148105412728552"
+      },
+      {
+        "file": "test-server.js",
+        "hash": "14794528233679806336"
+      },
+      {
+        "file": "unused_assets/AcademGPT – Complete Unified Project Structure (Frontend + Backend).docx",
+        "hash": "2338767680690034311"
+      },
+      {
+        "file": "unused_assets/AcademGPT – Strategic End to End Pipeline (Backend & AI Integration).docx",
+        "hash": "499117399253506301"
+      },
+      {
+        "file": "unused_assets/End-to-End Generative AI Infrastructure Optimization for an AI-Powered Academic Advising System.docx",
+        "hash": "5501510974444432534"
+      },
+      {
+        "file": "unused_assets/From Zero to Running NestJS Server – AcademGPT Backend Setup.docx",
+        "hash": "11713326432332501615"
+      },
+      {
+        "file": "unused_assets/Full component library (buttons, cards, etc. ready)",
+        "hash": "901074698368572458"
+      },
+      {
+        "file": "unused_assets/Full component library (buttons, cards, etc. ready).txt",
+        "hash": "901074698368572458"
+      },
+      {
+        "file": "unused_assets/Pop-Up-Campaign.png",
+        "hash": "6802590585865478252"
+      },
+      {
+        "file": "unused_assets/To Dos.txt",
+        "hash": "18321953613666927963"
+      },
+      {
+        "file": "unused_assets/Unified folder structure for AcademGPT.txt",
+        "hash": "1394610040193336206"
+      },
+      {
+        "file": "unused_assets/academgpt-schema-new.sql",
+        "hash": "4374219067254620819"
+      },
+      {
+        "file": "unused_assets/academgpt_design_system.txt",
+        "hash": "15457676803336744442"
+      },
+      {
+        "file": "unused_assets/academgpt_llm_response_finetuning(googlecolab).py",
+        "hash": "16713331188254258033"
+      },
+      {
+        "file": "unused_assets/academgpt_llm_response_finetuning(googlecolabv1.2).py",
+        "hash": "11998170677500268319"
+      },
+      {
+        "file": "unused_assets/academgpt_llm_response_finetuning(googlecolabv1.3)",
+        "hash": "11998170677500268319"
+      },
+      {
+        "file": "unused_assets/academgpt_llm_response_finetuning.py",
+        "hash": "13716736725142818133"
+      },
+      {
+        "file": "unused_assets/academic_risk.csv",
+        "hash": "13589021144018901046"
+      },
+      {
+        "file": "unused_assets/app.log",
+        "hash": "2601977525268503054"
+      },
+      {
+        "file": "unused_assets/course_recommendation.csv",
+        "hash": "5063953377763260858"
+      },
+      {
+        "file": "unused_assets/escalation.csv",
+        "hash": "8526949422841932195"
+      },
+      {
+        "file": "unused_assets/geminiGPT8-Settings.html",
+        "hash": "13906698023439332947"
+      },
+      {
+        "file": "unused_assets/graduation.csv",
+        "hash": "15780454218337217485"
+      },
+      {
+        "file": "unused_assets/intent.csv",
+        "hash": "8360685427668624304"
+      },
+      {
+        "file": "unused_assets/markup-minified.html",
+        "hash": "12308022064404086850"
+      },
+      {
+        "file": "unused_assets/markup.html",
+        "hash": "8065442078179036279"
+      },
+      {
+        "file": "unused_assets/policy_compliance.csv",
+        "hash": "5646393908016794764"
+      },
+      {
+        "file": "unused_assets/policy_qa.csv",
+        "hash": "3406266309089601085"
+      },
+      {
+        "file": "unused_assets/response.jsonl",
+        "hash": "15547856127505210021"
+      },
+      {
+        "file": "unused_assets/rl_trajectories.jsonl",
+        "hash": "17872576441580898509"
+      },
+      {
+        "file": "unused_assets/script.js",
+        "hash": "18296660533696284212"
+      },
+      {
+        "file": "unused_assets/socket.client.ts.png",
+        "hash": "13227090534602759913"
+      },
+      {
+        "file": "unused_assets/~$ademGPT – Complete Unified Project Structure (Frontend + Backend).docx",
+        "hash": "14467144393465828612"
+      },
+      {
+        "file": "unused_assets/~$ademGPT – Strategic End to End Pipeline (Backend & AI Integration).docx",
+        "hash": "7781825274533606659"
+      },
+      {
+        "file": "unused_assets/~$om Zero to Running NestJS Server – AcademGPT Backend Setup.docx",
+        "hash": "5819405264035596881"
+      },
+      {
+        "file": "unused_assets/~WRL3664.tmp",
+        "hash": "14229502189612727373"
       },
       {
         "file": "web/.gitignore",
@@ -39,127 +499,563 @@
       },
       {
         "file": "web/app.vue",
-        "hash": "10576739408876203374"
+        "hash": "14894935702854084490"
       },
       {
         "file": "web/assets/css/main.css",
-        "hash": "3391553823493686170"
+        "hash": "18232415764972054707"
+      },
+      {
+        "file": "web/assets/images/academgpt-logo-1.png",
+        "hash": "18339114256482456649"
+      },
+      {
+        "file": "web/assets/images/academgpt-logo.png",
+        "hash": "18339114256482456649"
       },
       {
         "file": "web/components/layout/AppHeader.vue",
-        "hash": "14415659521536622684"
+        "hash": "1271810933127413111"
       },
       {
         "file": "web/components/layout/AppSidebar.vue",
-        "hash": "2012970876657184261"
+        "hash": "1150944421175699846"
       },
       {
         "file": "web/components/layout/AppTopbar.vue",
-        "hash": "2425813357046162339"
+        "hash": "7687578644211878428"
+      },
+      {
+        "file": "web/components/layout/DropdownItem.vue",
+        "hash": "15437695175678091601"
+      },
+      {
+        "file": "web/components/layout/NotificationsDropdown.vue",
+        "hash": "1139664932572244795"
       },
       {
         "file": "web/components/layout/SidebarLink.vue",
-        "hash": "14289443633782013569"
+        "hash": "7147411764641411306"
+      },
+      {
+        "file": "web/components/layout/SplashScreen.vue",
+        "hash": "7772134697495112285"
       },
       {
         "file": "web/components/layout/UserDropdown.vue",
-        "hash": "12807021391648274982"
+        "hash": "2376321710479816176"
+      },
+      {
+        "file": "web/components/ui/AppModal.vue",
+        "hash": "11056522768011946121"
+      },
+      {
+        "file": "web/components/ui/BaseAccordion.vue",
+        "hash": "14334897374687091733"
       },
       {
         "file": "web/components/ui/BaseBadge.vue",
-        "hash": "5258381898176478499"
+        "hash": "15526535203761977180"
       },
       {
         "file": "web/components/ui/BaseButton.vue",
-        "hash": "14855185753838358862"
+        "hash": "8996675078921619710"
       },
       {
         "file": "web/components/ui/BaseCard.vue",
-        "hash": "4255744571820286796"
+        "hash": "7283285184291556000"
       },
       {
         "file": "web/components/ui/BaseContainer.vue",
-        "hash": "5335670897922495967"
+        "hash": "6694310938454014214"
       },
       {
         "file": "web/components/ui/BaseInput.vue",
-        "hash": "206991876941112572"
+        "hash": "12915663577536488205"
       },
       {
-        "file": "web/features/advisors/components/AdvisorChat.vue",
+        "file": "web/components/ui/Toggle.vue",
+        "hash": "14483448316576032875"
+      },
+      {
+        "file": "web/composables/useChatSync.ts",
+        "hash": "16807510874697184517"
+      },
+      {
+        "file": "web/composables/useNotifier.ts",
+        "hash": "11104685019922856616"
+      },
+      {
+        "file": "web/composables/useToast.ts",
+        "hash": "8807970407103307582"
+      },
+      {
+        "file": "web/features/admin/components/AdminLayout.vue",
+        "hash": "63500224855766311"
+      },
+      {
+        "file": "web/features/admin/components/BatchUploadModal.vue",
+        "hash": "12734013106258349684"
+      },
+      {
+        "file": "web/features/admin/components/HITLQueueTable.vue",
         "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/admin/components/KnowledgeBaseManager.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/admin/components/ModelConfigPanel.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/admin/components/PerformanceMetrics.vue",
+        "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/admin/components/UserFormModal.vue",
+        "hash": "8185061113244275477"
+      },
+      {
+        "file": "web/features/admin/composables/useAIGovernance.ts",
+        "hash": "12949763018634464365"
+      },
+      {
+        "file": "web/features/admin/composables/useAcademic.ts",
+        "hash": "12000475346701593333"
+      },
+      {
+        "file": "web/features/admin/composables/useAnalytics.ts",
+        "hash": "11900046917789806451"
+      },
+      {
+        "file": "web/features/admin/composables/useCommunications.ts",
+        "hash": "5292165285075181498"
+      },
+      {
+        "file": "web/features/admin/composables/useCompliance.ts",
+        "hash": "2828820068527896108"
+      },
+      {
+        "file": "web/features/admin/composables/useKnowledgeBase.ts",
+        "hash": "3261508122274173223"
+      },
+      {
+        "file": "web/features/admin/composables/useUserManagement.ts",
+        "hash": "6253324503763058644"
+      },
+      {
+        "file": "web/features/admin/constants/admin-menu.ts",
+        "hash": "5758715473787197651"
+      },
+      {
+        "file": "web/features/admin/stores/academic.store.ts",
+        "hash": "828101429964127678"
+      },
+      {
+        "file": "web/features/admin/stores/admin.store.ts",
+        "hash": "8891180201071430834"
+      },
+      {
+        "file": "web/features/admin/stores/ai-governance.store.ts",
+        "hash": "3586883858900186197"
+      },
+      {
+        "file": "web/features/admin/stores/analytics.store.ts",
+        "hash": "13430831674343336028"
+      },
+      {
+        "file": "web/features/admin/stores/communications.store.ts",
+        "hash": "12334360375394421753"
+      },
+      {
+        "file": "web/features/admin/stores/compliance.store.ts",
+        "hash": "7591063916065690301"
+      },
+      {
+        "file": "web/features/admin/stores/knowledge-base.store.ts",
+        "hash": "13379277566093093122"
+      },
+      {
+        "file": "web/features/admin/stores/users.store.ts",
+        "hash": "17177379048781147162"
+      },
+      {
+        "file": "web/features/advisor/components/AdviseeTable.vue",
+        "hash": "4800395282860754721"
+      },
+      {
+        "file": "web/features/advisor/components/AdvisorLayout.vue",
+        "hash": "4809840701961222654"
+      },
+      {
+        "file": "web/features/advisor/components/EscalationChatPanel.vue",
+        "hash": "14727532684886898085"
+      },
+      {
+        "file": "web/features/advisor/components/EscalationQueueTable.vue",
+        "hash": "14310861718316812081"
+      },
+      {
+        "file": "web/features/advisor/components/NotesEditor.vue",
+        "hash": "16094091188634083059"
+      },
+      {
+        "file": "web/features/advisor/components/PerformanceCards.vue",
+        "hash": "4181010779295707503"
+      },
+      {
+        "file": "web/features/advisor/components/ScheduleCalendar.vue",
+        "hash": "6197480569827905168"
+      },
+      {
+        "file": "web/features/advisor/components/UnifiedChat.vue",
+        "hash": "13998959425018501156"
+      },
+      {
+        "file": "web/features/advisor/composables/useAdviseeManagement.ts",
+        "hash": "10888351016479434292"
+      },
+      {
+        "file": "web/features/advisor/composables/useAdvisorAnalytics.ts",
+        "hash": "14478130315362719503"
+      },
+      {
+        "file": "web/features/advisor/composables/useAdvisorNotes.ts",
+        "hash": "8157224236200205187"
+      },
+      {
+        "file": "web/features/advisor/composables/useAdvisorScheduling.ts",
+        "hash": "15971016886091711552"
+      },
+      {
+        "file": "web/features/advisor/composables/useEscalationManagement.ts",
+        "hash": "12808684087652287836"
+      },
+      {
+        "file": "web/features/advisor/constants/advisor-menu.t",
+        "hash": "8362867293765802114"
+      },
+      {
+        "file": "web/features/advisor/constants/advisor-menu.ts",
+        "hash": "10020095102580667794"
+      },
+      {
+        "file": "web/features/advisor/stores/adviseeChat.store.ts",
+        "hash": "7501031542588149222"
+      },
+      {
+        "file": "web/features/advisor/stores/advisees.store.ts",
+        "hash": "10057503120816758215"
+      },
+      {
+        "file": "web/features/advisor/stores/analytics.store.ts",
+        "hash": "3864443162336736086"
+      },
+      {
+        "file": "web/features/advisor/stores/escalations.store.ts",
+        "hash": "10335525163094769201"
+      },
+      {
+        "file": "web/features/advisor/stores/notes.store.ts",
+        "hash": "3586333305075123758"
+      },
+      {
+        "file": "web/features/advisor/stores/scheduling.store.ts",
+        "hash": "4261349343962895867"
+      },
+      {
+        "file": "web/features/advisor/types/advisor-analytics.ts",
+        "hash": "13833929819325036801"
+      },
+      {
+        "file": "web/features/advisor/types/advisor-escalation.ts",
+        "hash": "2856404051734581878"
+      },
+      {
+        "file": "web/features/advisor/types/advisor-scheduling.ts",
+        "hash": "443304046586556613"
+      },
+      {
+        "file": "web/features/advisors/components/CannedResponseAccordion.vue",
+        "hash": "8485462690523508960"
+      },
+      {
+        "file": "web/features/advisors/components/ChatParticipantsSidebar.vue",
+        "hash": "2749594911779493314"
+      },
+      {
+        "file": "web/features/advisors/components/HeaderToggle.vue",
+        "hash": "2039184271116600732"
+      },
+      {
+        "file": "web/features/advisors/components/MessageBubble.vue",
+        "hash": "2656591734945688576"
       },
       {
         "file": "web/features/advisors/components/MessageInput.vue",
-        "hash": "3244421341483603138"
+        "hash": "17552071031931074716"
       },
       {
         "file": "web/features/advisors/components/MessageList.vue",
+        "hash": "4214808012207293843"
+      },
+      {
+        "file": "web/features/advisors/components/SchedulingForm.vue",
+        "hash": "18180712764245721391"
+      },
+      {
+        "file": "web/features/advisors/composables/useAdvisors.ts",
+        "hash": "11258555440999343300"
+      },
+      {
+        "file": "web/features/advisors/composables/useRealtime.ts",
         "hash": "3244421341483603138"
+      },
+      {
+        "file": "web/features/advisors/stores/advisors.store.ts",
+        "hash": "9467154996046495527"
+      },
+      {
+        "file": "web/features/ai-orchestration/composables/useAI.ts",
+        "hash": "6057127265796453359"
+      },
+      {
+        "file": "web/features/ai-orchestration/stores/ai.store.ts",
+        "hash": "14562440092530344820"
+      },
+      {
+        "file": "web/features/ai-orchestration/types/ai-orchestration.ts",
+        "hash": "3938527161768239798"
+      },
+      {
+        "file": "web/features/auditor/components/AuditLogTable.vue",
+        "hash": "5452765871540706408"
+      },
+      {
+        "file": "web/features/auditor/components/AuditorLayout.vue",
+        "hash": "10847003114142105531"
+      },
+      {
+        "file": "web/features/auditor/components/ComplianceIncidentCard.vue",
+        "hash": "10156978249972504458"
+      },
+      {
+        "file": "web/features/auditor/composables/useAIGovernance.ts",
+        "hash": "13812370091847894247"
+      },
+      {
+        "file": "web/features/auditor/composables/useAuditLogs.ts",
+        "hash": "10642457556446863084"
+      },
+      {
+        "file": "web/features/auditor/composables/useAuditorReports.ts",
+        "hash": "15066554097879860200"
+      },
+      {
+        "file": "web/features/auditor/composables/useCompliance.ts",
+        "hash": "15437592994062552289"
+      },
+      {
+        "file": "web/features/auditor/composables/useDataCompliance.ts",
+        "hash": "5885722010444349528"
+      },
+      {
+        "file": "web/features/auditor/composables/useSessionMonitoring.ts",
+        "hash": "18185747344364286988"
+      },
+      {
+        "file": "web/features/auditor/composables/useSidebar.ts",
+        "hash": "17763409821807171365"
+      },
+      {
+        "file": "web/features/auditor/composables/useSystemHealth.ts",
+        "hash": "10259618677050064568"
+      },
+      {
+        "file": "web/features/auditor/constants/auditor-menu.ts",
+        "hash": "9433884978816000665"
+      },
+      {
+        "file": "web/features/auditor/stores/ai-governance.store.ts",
+        "hash": "11580556181706190631"
+      },
+      {
+        "file": "web/features/auditor/stores/audit-logs.store.ts",
+        "hash": "4065243312560438082"
+      },
+      {
+        "file": "web/features/auditor/stores/compliance.store.ts",
+        "hash": "18415127178847811142"
+      },
+      {
+        "file": "web/features/auditor/stores/data-compliance.store.ts",
+        "hash": "8073509176078143991"
+      },
+      {
+        "file": "web/features/auditor/stores/reports.store.ts",
+        "hash": "3535122281433071570"
+      },
+      {
+        "file": "web/features/auditor/stores/session-monitoring.store.ts",
+        "hash": "2575884973670474469"
+      },
+      {
+        "file": "web/features/auditor/stores/system-health.store.ts",
+        "hash": "12247448023292558603"
+      },
+      {
+        "file": "web/features/auditor/types/ai-governance.ts",
+        "hash": "4323997969439845876"
+      },
+      {
+        "file": "web/features/auditor/types/auditor-dashboard.ts",
+        "hash": "6494573875996351737"
+      },
+      {
+        "file": "web/features/auditor/types/data-compliance.ts",
+        "hash": "12589694007344780218"
+      },
+      {
+        "file": "web/features/auditor/types/session-monitoring.ts",
+        "hash": "6797450695675371825"
+      },
+      {
+        "file": "web/features/auth/stores/auth.store.ts",
+        "hash": "7555048290674480272"
       },
       {
         "file": "web/features/calendar/components/CalendarDay.vue",
-        "hash": "16278837843561266437"
+        "hash": "6387423564846953196"
       },
       {
         "file": "web/features/calendar/components/CalendarGrid.vue",
-        "hash": "4763230589381952395"
+        "hash": "17748005912586874853"
       },
       {
         "file": "web/features/calendar/components/CalendarHeader.vue",
-        "hash": "17015735483996104999"
+        "hash": "11583212176283474844"
+      },
+      {
+        "file": "web/features/calendar/components/EventList.vue",
+        "hash": "2255657449839173382"
+      },
+      {
+        "file": "web/features/calendar/components/QuickAddModal.vue",
+        "hash": "3417946930956130462"
       },
       {
         "file": "web/features/calendar/composables/useCalendar.ts",
-        "hash": "10994328930062637742"
+        "hash": "8762025073402046662"
       },
       {
         "file": "web/features/calendar/stores/calendar.store.ts",
-        "hash": "8294430843443576891"
+        "hash": "6030048496937782353"
+      },
+      {
+        "file": "web/features/chat/components/ChatHistorySidebar.vue",
+        "hash": "14359125710238172198"
       },
       {
         "file": "web/features/chat/components/ChatWindow.vue",
-        "hash": "4390988767499090844"
+        "hash": "13004337752227952767"
+      },
+      {
+        "file": "web/features/chat/components/ConfigTools.vue",
+        "hash": "5403382587179499242"
       },
       {
         "file": "web/features/chat/components/MessageBubble.vue",
-        "hash": "14891659869495980358"
+        "hash": "15376597503020287140"
+      },
+      {
+        "file": "web/features/chat/components/ParticipantGrid.vue",
+        "hash": "2509999340984991780"
+      },
+      {
+        "file": "web/features/chat/components/UnifiedChat.vue",
+        "hash": "6730029604056962333"
+      },
+      {
+        "file": "web/features/chat/components/chat.vue",
+        "hash": "11279885603969574822"
       },
       {
         "file": "web/features/chat/composables/useChat.ts",
-        "hash": "17334534124491555637"
+        "hash": "13642885971611724016"
       },
       {
         "file": "web/features/chat/stores/chat.store.ts",
-        "hash": "12505498819750296524"
+        "hash": "3916568821413610276"
       },
       {
-        "file": "web/features/dashboard/components/StatCard.vue",
-        "hash": "4169214032989980211"
+        "file": "web/features/dashboard/components/DeadLinesList.vue",
+        "hash": "1764876822488432908"
       },
       {
-        "file": "web/features/dashboard/components/StatsGrid.vue",
-        "hash": "14042254502994948297"
+        "file": "web/features/dashboard/components/ProgressTracker.vue",
+        "hash": "5205345617882416951"
+      },
+      {
+        "file": "web/features/dashboard/components/QuickActions.vue",
+        "hash": "1494916861452073406"
+      },
+      {
+        "file": "web/features/dashboard/components/ResourceHub.vue",
+        "hash": "2781108768360345467"
+      },
+      {
+        "file": "web/features/dashboard/components/ScheduleList.vue",
+        "hash": "9134310645998489428"
       },
       {
         "file": "web/features/dashboard/components/WelcomeBanner.vue",
-        "hash": "16313391186607032322"
+        "hash": "229512276264215643"
       },
       {
         "file": "web/features/dashboard/composables/useDashboard.ts",
-        "hash": "16181487786495095063"
+        "hash": "18310532518810793966"
       },
       {
-        "file": "web/features/goals/components/GoalInput.vue",
-        "hash": "3244421341483603138"
+        "file": "web/features/dashboard/stores/dfsdsfsd.ts",
+        "hash": "9507735044507915807"
       },
       {
-        "file": "web/features/goals/components/GoalItem.vue",
-        "hash": "3244421341483603138"
+        "file": "web/features/goals/components/GoalCard.vue",
+        "hash": "5891756473897974272"
       },
       {
-        "file": "web/features/goals/components/GoalList.vue",
-        "hash": "3244421341483603138"
+        "file": "web/features/goals/components/GoalFormModal.vue",
+        "hash": "5153585609237694153"
+      },
+      {
+        "file": "web/features/goals/components/GoalsHeader.vue",
+        "hash": "4637757480610264556"
+      },
+      {
+        "file": "web/features/goals/composables/useGoals.ts",
+        "hash": "11315785011874534283"
+      },
+      {
+        "file": "web/features/goals/stores/goals.store.ts",
+        "hash": "6484670289554203462"
+      },
+      {
+        "file": "web/features/notifications/components/ComposeModal.vue",
+        "hash": "7794186364803253734"
+      },
+      {
+        "file": "web/features/notifications/components/DeleteConfirmationModal.vue",
+        "hash": "4954736962351916147"
+      },
+      {
+        "file": "web/features/notifications/composables/useNotifier.ts",
+        "hash": "11104685019922856616"
+      },
+      {
+        "file": "web/features/notifications/stores/notification.store.ts",
+        "hash": "2816151288897367884"
       },
       {
         "file": "web/features/planner/components/TaskInput.vue",
@@ -182,100 +1078,416 @@
         "hash": "9832148450967464750"
       },
       {
-        "file": "web/features/progress/components/ProgressChart.vue",
-        "hash": "11212495418541274259"
+        "file": "web/features/progress/components/AcademicTimeline.vue",
+        "hash": "1078584718899912803"
       },
       {
-        "file": "web/features/progress/components/ProgressStats.vue",
-        "hash": "8629600308321809247"
+        "file": "web/features/progress/components/CriticalIssuesCard.vue",
+        "hash": "7221629161448305177"
       },
       {
-        "file": "web/features/progress/components/ProgressSummary.vue",
-        "hash": "13225002909640199587"
+        "file": "web/features/progress/components/DataSyncUploader.vue",
+        "hash": "4811848713154957755"
       },
       {
-        "file": "web/features/progress/composables/useProgress.ts",
-        "hash": "13466243116228887560"
+        "file": "web/features/progress/components/NextStepsCard.vue",
+        "hash": "12968869650112245974"
       },
       {
-        "file": "web/features/progress/stores/calendar.store.ts",
-        "hash": "8294430843443576891"
+        "file": "web/features/progress/components/OverallProgressCard.vue",
+        "hash": "2497646577215028084"
+      },
+      {
+        "file": "web/features/progress/components/RequirementsBreakdown.vue",
+        "hash": "7609021222677006103"
+      },
+      {
+        "file": "web/features/progress/composables/useDegreeProgress.ts",
+        "hash": "1801055538617729782"
+      },
+      {
+        "file": "web/features/progress/stores/progress.store.ts",
+        "hash": "2629163326439074192"
+      },
+      {
+        "file": "web/features/resources/components/CampusResourceCard.vue",
+        "hash": "6466183400537268387"
       },
       {
         "file": "web/features/resources/components/ResourceCard.vue",
-        "hash": "3244421341483603138"
+        "hash": "12327069302418522459"
       },
       {
-        "file": "web/features/resources/components/ResourceList.vue",
-        "hash": "3244421341483603138"
+        "file": "web/features/resources/components/ResourceHeader.vue",
+        "hash": "13220460814062805033"
+      },
+      {
+        "file": "web/features/resources/components/SmartFeatureCategoryModal.vue",
+        "hash": "11038473235762240561"
+      },
+      {
+        "file": "web/features/resources/components/SmartFeatureItemModal.vue",
+        "hash": "3055213864387784533"
+      },
+      {
+        "file": "web/features/resources/components/SmartFeaturesSection.vue",
+        "hash": "12362409045623235933"
+      },
+      {
+        "file": "web/features/resources/components/UploadModal.vue",
+        "hash": "15640100720482913078"
+      },
+      {
+        "file": "web/features/resources/composables/useResource.ts",
+        "hash": "5765097202918082733"
+      },
+      {
+        "file": "web/features/resources/stores/resource.store.ts",
+        "hash": "1824732208158929626"
+      },
+      {
+        "file": "web/features/settings/Composables/useSettings.ts",
+        "hash": "17261234057491479842"
+      },
+      {
+        "file": "web/features/settings/components/ChangePasswordModal.vue",
+        "hash": "242985361060065869"
       },
       {
         "file": "web/features/settings/components/SettingsModal.vue",
-        "hash": "7396907664585836352"
+        "hash": "4118042100268505972"
+      },
+      {
+        "file": "web/features/settings/components/SettingsPanel.vue",
+        "hash": "14788396924927771257"
       },
       {
         "file": "web/features/settings/stores/settings.store.ts",
-        "hash": "4095494473764870431"
+        "hash": "16376337566753101635"
       },
       {
-        "file": "web/features/timetable/components/TimetableGrid.vue",
-        "hash": "16330132607598754047"
+        "file": "web/features/sidebar/components/SidebarGroup.vue",
+        "hash": "10254422807885198611"
+      },
+      {
+        "file": "web/features/sidebar/components/SidebarItem.vue",
+        "hash": "4463038127321786103"
+      },
+      {
+        "file": "web/features/sidebar/components/SidebarSection.vue",
+        "hash": "2894600466402829974"
+      },
+      {
+        "file": "web/features/sidebar/composables/useSidebar.ts",
+        "hash": "14307622185208265353"
+      },
+      {
+        "file": "web/features/sidebar/stores/sidebar.store.ts",
+        "hash": "1423737319663529421"
+      },
+      {
+        "file": "web/features/timetable/components/AvailableCoursesList.vue",
+        "hash": "3194393120057618030"
+      },
+      {
+        "file": "web/features/timetable/components/CreditPill.vue",
+        "hash": "15106557290020449004"
+      },
+      {
+        "file": "web/features/timetable/components/PrintButton.vue",
+        "hash": "12129063542660896336"
+      },
+      {
+        "file": "web/features/timetable/components/ScheduleGrid.vue",
+        "hash": "552952099267773683"
+      },
+      {
+        "file": "web/features/timetable/components/SemesterTabs.vue",
+        "hash": "10595418832389046816"
+      },
+      {
+        "file": "web/features/timetable/composables/useTimetable.ts",
+        "hash": "3634772382577080946"
+      },
+      {
+        "file": "web/features/timetable/stores/timetable.store.ts",
+        "hash": "6217718758874829393"
       },
       {
         "file": "web/layouts/auth.vue",
-        "hash": "14457421845352022447"
+        "hash": "12033131521834797644"
       },
       {
         "file": "web/layouts/default.vue",
-        "hash": "18330388755631864737"
+        "hash": "6939675564862540360"
+      },
+      {
+        "file": "web/locales/en.json",
+        "hash": "2150454070384111385"
+      },
+      {
+        "file": "web/locales/fr.json",
+        "hash": "9415976788917347242"
+      },
+      {
+        "file": "web/middleware/admin.ts",
+        "hash": "3716202113363484975"
+      },
+      {
+        "file": "web/middleware/advisor.ts",
+        "hash": "17948016794921879519"
+      },
+      {
+        "file": "web/middleware/auth.global.ts",
+        "hash": "13655573484893706496"
+      },
+      {
+        "file": "web/middleware/sidebar-sync.ts",
+        "hash": "2693026997433182120"
       },
       {
         "file": "web/nuxt.config.ts",
-        "hash": "4027586901120269055"
+        "hash": "16600088616530383877"
       },
       {
         "file": "web/package-lock.json",
-        "hash": "2411831707361119170"
+        "hash": "8261510903999476806"
       },
       {
         "file": "web/package.json",
-        "hash": "4193303133775609650"
+        "hash": "4097743597571765484"
       },
       {
-        "file": "web/pages/calendar.vue",
-        "hash": "4623595714017472577"
+        "file": "web/pages/admin/academic/calendar.vue",
+        "hash": "9344048133966232784"
       },
       {
-        "file": "web/pages/chat.vue",
-        "hash": "7647247468913231927"
+        "file": "web/pages/admin/academic/courses.vue",
+        "hash": "3734553587960113274"
+      },
+      {
+        "file": "web/pages/admin/academic/degrees.vue",
+        "hash": "17840039756885002902"
+      },
+      {
+        "file": "web/pages/admin/academic/policies.vue",
+        "hash": "15184430840512012131"
+      },
+      {
+        "file": "web/pages/admin/academic/progression.vue",
+        "hash": "12819967062878213435"
+      },
+      {
+        "file": "web/pages/admin/academic/registration.vue",
+        "hash": "5565898233131141538"
+      },
+      {
+        "file": "web/pages/admin/ai/config.vue",
+        "hash": "731264579276846986"
+      },
+      {
+        "file": "web/pages/admin/ai/hitl-queue.vue",
+        "hash": "17286500876231794863"
+      },
+      {
+        "file": "web/pages/admin/ai/knowledge-base.vue",
+        "hash": "5639832645944291051"
+      },
+      {
+        "file": "web/pages/admin/ai/metrics.vue",
+        "hash": "9960428138313826731"
+      },
+      {
+        "file": "web/pages/admin/analytics.vue",
+        "hash": "6845419322189041099"
+      },
+      {
+        "file": "web/pages/admin/communications/announcements.vue",
+        "hash": "2270738327591449759"
+      },
+      {
+        "file": "web/pages/admin/communications/campaigns.vue",
+        "hash": "12440053718323233029"
+      },
+      {
+        "file": "web/pages/admin/communications/conversations.vue",
+        "hash": "16025216062119754394"
+      },
+      {
+        "file": "web/pages/admin/communications/templates.vue",
+        "hash": "11445918186304790208"
+      },
+      {
+        "file": "web/pages/admin/compliance/audit-logs.vue",
+        "hash": "6975359619558629664"
+      },
+      {
+        "file": "web/pages/admin/compliance/consent.vue",
+        "hash": "12738547032259477658"
+      },
+      {
+        "file": "web/pages/admin/compliance/incidents.vue",
+        "hash": "11388984143099793276"
+      },
+      {
+        "file": "web/pages/admin/compliance/reports.vue",
+        "hash": "1219721756653068750"
+      },
+      {
+        "file": "web/pages/admin/dashboard.vue",
+        "hash": "589658877629866356"
+      },
+      {
+        "file": "web/pages/admin/users/admins.vue",
+        "hash": "10290286386555815347"
+      },
+      {
+        "file": "web/pages/admin/users/advisors.vue",
+        "hash": "17895183403396438894"
+      },
+      {
+        "file": "web/pages/admin/users/auditors.vue",
+        "hash": "2345258075259120224"
+      },
+      {
+        "file": "web/pages/admin/users/students.vue",
+        "hash": "4632201938799715581"
+      },
+      {
+        "file": "web/pages/advisor/advisees/[id].vue",
+        "hash": "5109474380388623710"
+      },
+      {
+        "file": "web/pages/advisor/advisees/index.vue",
+        "hash": "10690016011114257012"
+      },
+      {
+        "file": "web/pages/advisor/analytics.vue",
+        "hash": "12749808220463644978"
+      },
+      {
+        "file": "web/pages/advisor/canned-responses.vue",
+        "hash": "16944812949611799692"
+      },
+      {
+        "file": "web/pages/advisor/chat.vue",
+        "hash": "5991590639254118723"
+      },
+      {
+        "file": "web/pages/advisor/dashboard.vue",
+        "hash": "165176117686509632"
+      },
+      {
+        "file": "web/pages/advisor/escalations/[id].vue",
+        "hash": "1735889054569059467"
+      },
+      {
+        "file": "web/pages/advisor/escalations/index.vue",
+        "hash": "3245779894035624347"
+      },
+      {
+        "file": "web/pages/advisor/notes.vue",
+        "hash": "16498731753396485603"
+      },
+      {
+        "file": "web/pages/advisor/schedule.vue",
+        "hash": "8785638059700073769"
+      },
+      {
+        "file": "web/pages/auditor/ai-governance.vue",
+        "hash": "10335014090056656214"
+      },
+      {
+        "file": "web/pages/auditor/audit-logs/index.vue",
+        "hash": "8891466950899873404"
+      },
+      {
+        "file": "web/pages/auditor/compliance/index.vue",
+        "hash": "4381716736714974263"
+      },
+      {
+        "file": "web/pages/auditor/dashboard.vue",
+        "hash": "9377478394405534051"
+      },
+      {
+        "file": "web/pages/auditor/data-compliance.vue",
+        "hash": "5707064759088435102"
+      },
+      {
+        "file": "web/pages/auditor/reports/index.vue",
+        "hash": "15770255819146610354"
+      },
+      {
+        "file": "web/pages/auditor/sessions.vue",
+        "hash": "4365383640884211297"
+      },
+      {
+        "file": "web/pages/auditor/system-health.vue",
+        "hash": "13429964571492721390"
       },
       {
         "file": "web/pages/index.vue",
-        "hash": "10045492923370147745"
+        "hash": "6174107417321822627"
       },
       {
         "file": "web/pages/login.vue",
-        "hash": "12421690785415393964"
+        "hash": "9854383394596542674"
       },
       {
-        "file": "web/pages/planner.vue",
-        "hash": "5429002600021232674"
+        "file": "web/pages/messages.vue",
+        "hash": "12283675197473950617"
       },
       {
-        "file": "web/pages/progress.vue",
-        "hash": "2381403812780982307"
+        "file": "web/pages/student/advisors.vue",
+        "hash": "8898475081602289083"
+      },
+      {
+        "file": "web/pages/student/calendar.vue",
+        "hash": "16595422987846361610"
+      },
+      {
+        "file": "web/pages/student/chat.vue",
+        "hash": "13438399665134496446"
       },
       {
         "file": "web/pages/student/dashboard.vue",
-        "hash": "6394504176881671356"
+        "hash": "148467989721069441"
+      },
+      {
+        "file": "web/pages/student/goals.vue",
+        "hash": "13017580090323489640"
+      },
+      {
+        "file": "web/pages/student/progress.vue",
+        "hash": "18341228593565497705"
+      },
+      {
+        "file": "web/pages/student/resources.vue",
+        "hash": "14469725096962801453"
+      },
+      {
+        "file": "web/pages/student/timetable.vue",
+        "hash": "6843698456435764673"
       },
       {
         "file": "web/pages/test.vue",
         "hash": "15435259867482543214"
       },
       {
+        "file": "web/plugins/i18n.ts",
+        "hash": "13342658585938493696"
+      },
+      {
+        "file": "web/plugins/socket.client.ts",
+        "hash": "13003768216758095863"
+      },
+      {
         "file": "web/pnpm-lock.yaml",
-        "hash": "17046148744327168333"
+        "hash": "4607000089881617275"
+      },
+      {
+        "file": "web/public/academgpt-logo.png",
+        "hash": "18339114256482456649"
       },
       {
         "file": "web/public/favicon.ico",
@@ -294,31 +1506,95 @@
         "hash": "10759154714850036915"
       },
       {
-        "file": "web/tailwind.config.js",
-        "hash": "6439452088505827264"
+        "file": "web/tailwind.config.ts",
+        "hash": "13483715262322373882"
       },
       {
         "file": "web/tsconfig.json",
         "hash": "14620515028376094423"
       },
       {
+        "file": "web/types/academic.ts",
+        "hash": "9056629198296518629"
+      },
+      {
+        "file": "web/types/admin.ts",
+        "hash": "1801949729204382422"
+      },
+      {
+        "file": "web/types/advisor-dashboard.ts",
+        "hash": "13477298679761273146"
+      },
+      {
+        "file": "web/types/advisor.ts",
+        "hash": "17863847156637541281"
+      },
+      {
+        "file": "web/types/ai-governance.ts",
+        "hash": "4685747592756032972"
+      },
+      {
+        "file": "web/types/analytics.ts",
+        "hash": "4890177644083361920"
+      },
+      {
         "file": "web/types/calendar.ts",
-        "hash": "13502831027532379410"
+        "hash": "10139812400697154532"
       },
       {
         "file": "web/types/chat.ts",
-        "hash": "17343914648255086544"
+        "hash": "15980645567838354537"
+      },
+      {
+        "file": "web/types/communications.ts",
+        "hash": "2025739433998856910"
+      },
+      {
+        "file": "web/types/compliance.ts",
+        "hash": "7210475367059571088"
+      },
+      {
+        "file": "web/types/conversation.ts",
+        "hash": "8284772741162813073"
+      },
+      {
+        "file": "web/types/goals.ts",
+        "hash": "4529084377583296190"
+      },
+      {
+        "file": "web/types/knowledge-base.ts",
+        "hash": "10585458177799514001"
+      },
+      {
+        "file": "web/types/notification.ts",
+        "hash": "8335284417569853894"
       },
       {
         "file": "web/types/planner.ts",
-        "hash": "7143824412125797936"
+        "hash": "7438156921549210023"
+      },
+      {
+        "file": "web/types/progress.ts",
+        "hash": "453719122922645977"
+      },
+      {
+        "file": "web/types/resource.ts",
+        "hash": "83565433574902488"
+      },
+      {
+        "file": "web/types/settings.ts",
+        "hash": "16423461662475741723"
+      },
+      {
+        "file": "web/types/timetable.ts",
+        "hash": "14227019514445011367"
       },
       {
         "file": "web/types/user.ts",
-        "hash": "2693225863124968711"
+        "hash": "17321372386705320524"
       }
     ],
     "projectFileMap": {}
   },
-  "externalNodesHash": "3244421341483603138"
+  "externalNodesHash": "9850084914182871069"
 }
